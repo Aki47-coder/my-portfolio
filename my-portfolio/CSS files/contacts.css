@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    background: rgb(190, 45, 45);
+    color: white;
+}
+
+/* LINKS */
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/*  NAVBAR */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 22px 9%;
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    list-style: none;
+    margin-left: 35px;
+}
+
+.navbar ul li a {
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.navbar ul li:hover a,
+.navbar ul li.active a {
+    color: #cfcfcf;
+}
+
+/*  CONTACTS SECTION */
+.contacts {
+    padding: 140px 8% 80px;
+    text-align: center;
+}
+
+.contacts h1 {
+    font-size: 48px;
+    margin-bottom: 60px;
+    font-weight: 700;
+}
+
+/* GRID LAYOUT */
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px 80px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ICON BOX */
+.social-grid a {
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 18px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s ease;
+}
+
+/* ICON SIZE */
+.social-grid i {
+    font-size: 70px;
+}
+
+/* TEXT */
+.social-grid span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* HOVER EFFECT */
+.social-grid a:hover {
+    transform: translateY(-8px);
+    background: black;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
